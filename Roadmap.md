@@ -1,4 +1,6 @@
-# Features to add
+## This is the current plan for features to add, and the order I'd like to add them. <br/>Expect this list to change over time.
+
+### Please add your suggestions to the [Issues Page](https://github.com/ScottLilly/SOSCSRPG/issues)
 
 ### Character enhancements
 * Additional character attributes (strength, intelligence, etc.)
