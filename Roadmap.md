@@ -5,6 +5,13 @@
 * Character classes (fighter, mage, etc.)
 * Add character creating screen
 
+### Wearable items
+* Add armor
+    * Apply effects to combat
+* Jewelry
+    * Apply effects to combat
+* Add enchantments to weapons/armor/jewelry
+
 ### Character skills
 * Skill levels
     * Improve when player crafts an item
@@ -16,20 +23,8 @@
 * Skill requirements
 * Workbenches/tools required
 
-### Wearables
-* Add armor
-    * Apply effects to combat
-* Jewelry
-    * Apply effects to combat
-* Add enchantments to weapons/armor/jewelry
-
 ### Magic
-    * Spells
-
-### Add timer to game
-* Crafting recipes takes time
-* Buffs/curses (over time)
-* Damage/heal over time
+* Spells
 
 ### Quest improvements
 * Complex NPC conversations
@@ -37,9 +32,10 @@
     * Repeatable
     * Quest chains (i.e., must complete first quest to get second)
 
-### Factions
-    * Increase/decrease, based on actions
-    * Opens locations/quests/recipes
+### Add timer to game
+* Crafting recipes takes time
+* Buffs/curses (over time)
+* Damage/heal over time
 
 ### Initial improved graphics
 * Better graphics
@@ -51,3 +47,11 @@
 * Internationalization (string literals in resource files)
 * Add audio
 * Joystick/game controller input
+
+# Possible future enhancements
+### Factions
+* Increase/decrease, based on actions
+* Opens locations/quests/recipes
+
+### Miscellaneous
+* Item wear and repair
