@@ -50,7 +50,14 @@
 * Add audio
 * Joystick/game controller input
 
-# Possible future enhancements
+# Possible/far future enhancements
+### UI to create game data
+* Users create/edit game items, locations, quests, monsters, etc
+* Update the XML/JSON data files
+
+### Convert to .NET 5
+* EOY 2020 or later
+
 ### Factions
 * Increase/decrease, based on actions
 * Opens locations/quests/recipes
