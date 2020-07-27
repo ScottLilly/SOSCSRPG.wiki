@@ -57,6 +57,7 @@
 
 ### Convert to .NET 5
 * EOY 2020 or later
+    * Need to check/update NuGet packages
 
 ### Factions
 * Increase/decrease, based on actions
