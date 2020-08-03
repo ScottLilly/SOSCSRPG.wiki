@@ -41,6 +41,7 @@
 
 ### Initial improved graphics
 * Better graphics
+    * Possibly use https://www.duality2d.net/
     * Animated (probably J-RPG style)
     * Character customization
     * Hair/skin/clothes
